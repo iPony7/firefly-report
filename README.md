@@ -41,6 +41,7 @@ git push -u origin main
 firefly-report-site/
 ├── index.html                              # 报告入口（归档列表）
 ├── firefly-competitive-2026-12-07.html     # 根目录报告，URL 形式贴近模板
+├── reports/index.html                      # 往期报告归档（按时间倒序）
 ├── reports/2026-12-07.html                 # 归档副本
 ├── robots.txt                              # 禁止搜索引擎索引
 ├── .nojekyll                               # 关闭 GitHub Pages 的 Jekyll 处理
